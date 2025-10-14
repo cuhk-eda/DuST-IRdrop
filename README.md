@@ -1,12 +1,12 @@
-# DUST: Fast Dynamic IR-Drop Prediction with Dual-path Spatial-Temporal Attention
+# DuST: Fast Dynamic IR-Drop Prediction with Dual-path Spatial-Temporal Attention
 
 
-This is the implementation of the [DATE'25 paper: Fast Dynamic IR-Drop Prediction with Dual-path Spatial-Temporal Attention](https://bunchgrape.github.io/docs/date25_irdrop_prediction.pdf)
+This is the implementation of the [DATE'25 paper: Fast Dynamic IR-Drop Prediction with Dual-path Spatial-Temporal Attention](https://ieeexplore.ieee.org/document/10992730)
 
 The model architecture is as shown in the following figure. 
 
 <div align="center">
-  <img src="img/model.png" width="500"/>
+  <img src="img/model.png" width="600"/>
 </div>
 
 
